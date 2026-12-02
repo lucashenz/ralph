@@ -1,0 +1,1261 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+debconf: delaying package configuration, since apt-utils is not installed
+Using existing test database for alias 'default'...
+Found 1726 test(s).
+......System check identified no issues (2 silenced).
+........................................................................EEEE..E...............E...........................Sitetrees found in `ralph.admin` app ...
+  Processing `ralph_admin` tree ...
+    Adding `Data Center` tree item ...
+    Adding `All hosts` tree item ...
+    Adding `Add dc host` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `DC Visualization` tree item ...
+    Adding `Hardware` tree item ...
+    Adding `Add data center asset` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Components` tree item ...
+    Adding `Network` tree item ...
+    Adding `Relations` tree item ...
+    Adding `Licences` tree item ...
+    Adding `Supports` tree item ...
+    Adding `Operations` tree item ...
+    Adding `Ports` tree item ...
+    Adding `Current transitions` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Virtual Servers` tree item ...
+    Adding `Add virtual server (vm)` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Components` tree item ...
+    Adding `Network` tree item ...
+    Adding `Licences` tree item ...
+    Adding `Current transitions` tree item ...
+    Adding `Clusters` tree item ...
+    Adding `Add cluster` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Licences` tree item ...
+    Adding `Data Centers` tree item ...
+    Adding `Add data center` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Racks` tree item ...
+    Adding `Add rack` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Rack Configuration` tree item ...
+    Adding `Switchport Grid` tree item ...
+    Adding `Rack accessories` tree item ...
+    Adding `Add rack accessory` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `accessories` tree item ...
+    Adding `Add accessory` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Databases` tree item ...
+    Adding `Add database` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Disk Shares` tree item ...
+    Adding `Add disk share` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Server Rooms` tree item ...
+    Adding `Add server room` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Preboots` tree item ...
+    Adding `Add preboot` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Preboot configuration` tree item ...
+    Adding `Add preboot configuration` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Preboot files` tree item ...
+    Adding `Add preboot file` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Switchports` tree item ...
+    Adding `Add port` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Cloud` tree item ...
+    Adding `Cloud hosts` tree item ...
+    Adding `Add cloud host` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Network` tree item ...
+    Adding `Cloud projects` tree item ...
+    Adding `Add cloud project` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Cloud flavors` tree item ...
+    Adding `Add cloud flavor` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Cloud providers` tree item ...
+    Adding `Add cloud provider` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Cloud images` tree item ...
+    Adding `Add cloud image` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Back Office` tree item ...
+    Adding `Access Cards` tree item ...
+    Adding `Add access card` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Current transitions` tree item ...
+    Adding `Hardware` tree item ...
+    Adding `Add back office asset` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Licence` tree item ...
+    Adding `Supports` tree item ...
+    Adding `Operations` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Current transitions` tree item ...
+    Adding `SIM Cards` tree item ...
+    Adding `Add sim card` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Current transitions` tree item ...
+    Adding `Accessory` tree item ...
+    Adding `Add accessory` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Assigned to users` tree item ...
+    Adding `Current transitions` tree item ...
+    Adding `Networks` tree item ...
+    Adding `Networks` tree item ...
+    Adding `Add network` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Network environments` tree item ...
+    Adding `Add network environment` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Network kind` tree item ...
+    Adding `Add network kind` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `IP Addresses` tree item ...
+    Adding `Add ip address` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `DHCP Servers` tree item ...
+    Adding `Add dhcp server` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `DNS Server Groups` tree item ...
+    Adding `Add dns server group` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `DNS Servers` tree item ...
+    Adding `Add dns server` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Licenses` tree item ...
+    Adding `Licences` tree item ...
+    Adding `Add licence` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Assignments` tree item ...
+    Adding `Assigned to users` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Types` tree item ...
+    Adding `Add licence type` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Software` tree item ...
+    Adding `Add software` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Intellectual Property` tree item ...
+    Adding `Trade Marks` tree item ...
+    Adding `Add trade mark` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Assigned to domain` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Designs` tree item ...
+    Adding `Add design` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Assigned to domain` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Patents` tree item ...
+    Adding `Add patent` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Assigned to domain` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Utility Models` tree item ...
+    Adding `Add utility model` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Assigned to domain` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Domains` tree item ...
+    Adding `Add domain` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Contracts` tree item ...
+    Adding `Add domain contract` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Registrants` tree item ...
+    Adding `Add domain registrant` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Owners` tree item ...
+    Adding `Add user` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Additional info` tree item ...
+    Adding `Transition history` tree item ...
+    Adding `DNS Providers` tree item ...
+    Adding `Add dns provider` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Domain Categories` tree item ...
+    Adding `Add domain category` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `SSL Certificates` tree item ...
+    Adding `Add ssl certificate` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Supports` tree item ...
+    Adding `Supports` tree item ...
+    Adding `Add support` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Assignments` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Types` tree item ...
+    Adding `Add support type` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Assets supports` tree item ...
+    Adding `Add base objects support` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Reports` tree item ...
+.    Adding `Category model` tree item ...
+    Adding `Category model status` tree item ...
+    Adding `Manufacturer category model` tree item ...
+    Adding `Status model` tree item ...
+    Adding `Asset - relations` tree item ...
+    Adding `Licence - relations` tree item ...
+    Adding `Assets - supports` tree item ...
+    Adding `Failures` tree item ...
+    Adding `Operations` tree item ...
+    Adding `Changes` tree item ...
+    Adding `Add change` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Problems` tree item ...
+    Adding `Add problem` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Incidents` tree item ...
+    Adding `Add incident` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Failures` tree item ...
+    Adding `Add failure` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `All` tree item ...
+    Adding `Add operation` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Attachments` tree item ...
+    Adding `Types` tree item ...
+    Adding `Add operation type` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Statuses` tree item ...
+    Adding `Add operation status` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Dashboards` tree item ...
+    Adding `Dashboards` tree item ...
+    Adding `Add dashboard` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Graphs` tree item ...
+    Adding `Add graph` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Settings` tree item ...
+    Adding `Asset model` tree item ...
+    Adding `Add model` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Asset category` tree item ...
+    Adding `Add category` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Manufacturer` tree item ...
+    Adding `Add manufacturer` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Manufacturer Kind` tree item ...
+    Adding `Add manufacturer kind` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Business segment` tree item ...
+    Adding `Add business segment` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Profit center` tree item ...
+    Adding `Add profit center` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Service` tree item ...
+    Adding `Add service / component` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Objects` tree item ...
+    Adding `Environment` tree item ...
+    Adding `Add environment` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Budget info` tree item ...
+    Adding `Add budget info` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Service Environment` tree item ...
+    Adding `Add service environment` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Configuration modules` tree item ...
+    Adding `Add configuration module` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Configuration classes` tree item ...
+    Adding `Add configuration class` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Asset holder` tree item ...
+    Adding `Add asset holder` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Users list` tree item ...
+    Adding `Add user` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Additional info` tree item ...
+    Adding `Transition history` tree item ...
+    Adding `Groups list` tree item ...
+    Adding `Add group` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Regions` tree item ...
+    Adding `Add region` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Visibility scopes` tree item ...
+    Adding `Add service-based visibility scope` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Access Zones` tree item ...
+    Adding `Add access zone` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Transitions` tree item ...
+    Adding `Add transition model` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Report template` tree item ...
+    Adding `Add report` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Custom fields` tree item ...
+    Adding `Add custom field` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Warehouses` tree item ...
+    Adding `Add warehouse` tree item ...
+    Adding `{{ original }}` tree item ...
+    Adding `Office Infrastructures` tree item ...
+    Adding `Add office infrastructure` tree item ...
+    Adding `{{ original }}` tree item ...
+..............................................................EEEE..E..............E...................................................................................................................................................E............................EEEEE.........................................Exported permissions for 1 groups to /tmp/tmpljfifrpn.json
+
++--------------------+-----------------------------+----------+
+| group              | permission                  | status   |
++--------------------+-----------------------------+----------+
+| RoundTripTestGroup | access_cards.add_accesscard | ASSIGNED |
++--------------------+-----------------------------+----------+
+(1 rows)
+
+Restored 1 assignment(s).
+....................................................Dedicated serializer not found for <class 'ralph.trade_marks.models.TradeMark'>
+Dedicated serializer not found for <class 'ralph.trade_marks.models.Patent'>
+Dedicated serializer not found for <class 'ralph.trade_marks.models.Design'>
+Dedicated serializer not found for <class 'ralph.trade_marks.models.UtilityModel'>
+.E................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................F...............................................................................................................................................................Imported records: 3
+Imported records: 3
+Import Warehouse resource from /app/src/ralph/data_importer/tests/samples/warehouses/1_Warehouse.csv
+0 deleted
+Done
+Import Warehouse resource from /app/src/ralph/data_importer/tests/samples/warehouses/2_Warehouse.csv
+0 deleted
+Done
+.Imported records: 3
+Imported records: 3
+Import Warehouse resource from /tmp/tmpuwfu8yzs/1_Warehouse.csv
+0 deleted
+Done
+Import Warehouse resource from /tmp/tmpuwfu8yzs/2_Warehouse.csv
+0 deleted
+Done
+..Imported records: 1
+Skipped records: 0
+Import ServerRoom resource from /app/src/ralph/data_importer/tests/samples/server_room.csv
+0 deleted
+Done
+Imported records: 1
+Skipped records: 0
+Import Rack resource from /app/src/ralph/data_importer/tests/samples/rack.csv
+0 deleted
+Done
+.Imported records: 2
+Skipped records: 0
+Import BackOfficeAsset resource from /app/src/ralph/data_importer/tests/samples/back_office_assets.csv
+0 deleted
+Done
+.Imported records: 2
+Import Region resource from /app/src/ralph/data_importer/tests/samples/regions.csv
+0 deleted
+Done
+.Imported records: 2
+Import Warehouse resource from /app/src/ralph/data_importer/tests/samples/warehouses.csv
+0 deleted
+Done
+.Imported records: 3
+Import Warehouse resource from /app/src/ralph/data_importer/tests/samples/warehouses_semicolon.csv
+0 deleted
+Done
+.Imported records: 2
+Import Warehouse resource from /app/src/ralph/data_importer/tests/samples/warehouses_skipid.csv
+0 deleted
+Done
+.Imported records: 3
+Import Warehouse resource from /app/src/ralph/data_importer/tests/samples/warehouses_tab.csv
+0 deleted
+Done
+.Imported records: 1
+Skipped records: 0
+Import DataCenterAsset resource from /app/src/ralph/data_importer/tests/samples/management_ip_blank.csv
+0 deleted
+Done
+.Imported records: 1
+Skipped records: 0
+Import DataCenterAsset resource from /app/src/ralph/data_importer/tests/samples/management_ip_existing.csv
+0 deleted
+Done
+.Imported records: 1
+Skipped records: 0
+Import DataCenterAsset resource from /app/src/ralph/data_importer/tests/samples/management_ip_existing.csv
+0 deleted
+Done
+................ssssssssGenerating Users and Groups
+Generating Back Office assets
+Generating Data Center assets
+Generating Supports
+Generating Licences
+Generating Transitions
+Generating Cloud Images
+done
+.....................E................................................................................................................................E........................................................................................................................................................................................./app/src/ralph/ssl_certificates/management/commands/import_ssl_certificates.py:125: CryptographyDeprecationWarning: Properties that return a naïve datetime object have been deprecated. Please switch to not_valid_after_utc.
+  if cert.not_valid_after < datetime.datetime.now():
+/app/src/ralph/ssl_certificates/management/commands/import_ssl_certificates.py:95: CryptographyDeprecationWarning: Properties that return a naïve datetime object have been deprecated. Please switch to not_valid_after_utc.
+  date_to=cert.not_valid_after,
+/app/src/ralph/ssl_certificates/management/commands/import_ssl_certificates.py:96: CryptographyDeprecationWarning: Properties that return a naïve datetime object have been deprecated. Please switch to not_valid_before_utc.
+  date_from=cert.not_valid_before,
+..Dir 404 not found. Please check certs_dir option.
+.....................................................................................................................................................................................................Server returned 404 status code with message "DC: fake-404, fake-dc doesn't exists."
+.Server returned 400 status code with message "Please specify DC or ENV."
+.............................
+======================================================================
+ERROR: test_import_export_permissions_073_ralph_operations_models_Change (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 216, in test_import_export_permissions
+    obj = self._create_object(model_path)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 104, in _create_object
+    obj = _import_string(factory_path)()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_import_export_permissions_074_ralph_operations_models_Failure (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 216, in test_import_export_permissions
+    obj = self._create_object(model_path)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 104, in _create_object
+    obj = _import_string(factory_path)()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_import_export_permissions_075_ralph_operations_models_Incident (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 216, in test_import_export_permissions
+    obj = self._create_object(model_path)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 104, in _create_object
+    obj = _import_string(factory_path)()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_import_export_permissions_076_ralph_operations_models_Operation (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 216, in test_import_export_permissions
+    obj = self._create_object(model_path)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 104, in _create_object
+    obj = _import_string(factory_path)()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_import_export_permissions_079_ralph_operations_models_Problem (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 216, in test_import_export_permissions
+    obj = self._create_object(model_path)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 104, in _create_object
+    obj = _import_string(factory_path)()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_import_export_permissions_095_ralph_trade_marks_models_TradeMark (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.ForeignKeyViolation: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 419, in _setup_and_call
+    self._post_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1279, in _post_teardown
+    self._fixture_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1509, in _fixture_teardown
+    connections[db_name].check_constraints()
+  File "/venv/lib/python3.10/site-packages/django/db/backends/postgresql/base.py", line 383, in check_constraints
+    cursor.execute("SET CONSTRAINTS ALL IMMEDIATE")
+  File "/app/src/ralph/lib/metrics/middlewares.py", line 71, in new_execute
+    return old_execute(self, sql, params)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+django.db.utils.IntegrityError: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+======================================================================
+ERROR: test_admin_forms_render_for_field_permission_scenarios_63_ralph_operations_models_Change (ralph.admin.tests.test_rendering.AdminFormRenderingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_rendering.py", line 66, in test_admin_forms_render_for_field_permission_scenarios
+    obj = factory()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_admin_forms_render_for_field_permission_scenarios_64_ralph_operations_models_Failure (ralph.admin.tests.test_rendering.AdminFormRenderingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_rendering.py", line 66, in test_admin_forms_render_for_field_permission_scenarios
+    obj = factory()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_admin_forms_render_for_field_permission_scenarios_65_ralph_operations_models_Incident (ralph.admin.tests.test_rendering.AdminFormRenderingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_rendering.py", line 66, in test_admin_forms_render_for_field_permission_scenarios
+    obj = factory()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_admin_forms_render_for_field_permission_scenarios_66_ralph_operations_models_Operation (ralph.admin.tests.test_rendering.AdminFormRenderingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_rendering.py", line 66, in test_admin_forms_render_for_field_permission_scenarios
+    obj = factory()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_admin_forms_render_for_field_permission_scenarios_69_ralph_operations_models_Problem (ralph.admin.tests.test_rendering.AdminFormRenderingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/test_rendering.py", line 66, in test_admin_forms_render_for_field_permission_scenarios
+    obj = factory()
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 40, in __call__
+    return cls.create(**kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_admin_forms_render_for_field_permission_scenarios_83_ralph_trade_marks_models_TradeMark (ralph.admin.tests.test_rendering.AdminFormRenderingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.ForeignKeyViolation: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 419, in _setup_and_call
+    self._post_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1279, in _post_teardown
+    self._fixture_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1509, in _fixture_teardown
+    connections[db_name].check_constraints()
+  File "/venv/lib/python3.10/site-packages/django/db/backends/postgresql/base.py", line 383, in check_constraints
+    cursor.execute("SET CONSTRAINTS ALL IMMEDIATE")
+  File "/app/src/ralph/lib/metrics/middlewares.py", line 71, in new_execute
+    return old_execute(self, sql, params)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+django.db.utils.IntegrityError: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+======================================================================
+ERROR: test_numbers_of_sql_query_and_response_status_is_200_067_TradeMark (ralph.admin.tests.tests_views.ViewsTest)
+TradeMark(id, created, modified, content_type, parent, remarks, service_env, configuration_path, baseobject_ptr, name, number, image, classes, valid_from, valid_to, business_owner, technical_owner, order_number_url, holder, status, registrar_institution, database_link, type)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.ForeignKeyViolation: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 419, in _setup_and_call
+    self._post_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1279, in _post_teardown
+    self._fixture_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1509, in _fixture_teardown
+    connections[db_name].check_constraints()
+  File "/venv/lib/python3.10/site-packages/django/db/backends/postgresql/base.py", line 383, in check_constraints
+    cursor.execute("SET CONSTRAINTS ALL IMMEDIATE")
+  File "/app/src/ralph/lib/metrics/middlewares.py", line 71, in new_execute
+    return old_execute(self, sql, params)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+django.db.utils.IntegrityError: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+======================================================================
+ERROR: test_numbers_of_sql_query_and_response_status_is_200_096_Operation (ralph.admin.tests.tests_views.ViewsTest)
+Operation(id, type, title, description, status, assignee, reporter, ticket_id, created_date, update_date, resolved_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/tests_views.py", line 181, in test_numbers_of_sql_query_and_response_status_is_200
+    factory_model.create_batch(10)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in create_batch
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in <listcomp>
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_numbers_of_sql_query_and_response_status_is_200_097_Change (ralph.admin.tests.tests_views.ViewsTest)
+Change(id, type, title, description, status, assignee, reporter, ticket_id, created_date, update_date, resolved_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/tests_views.py", line 181, in test_numbers_of_sql_query_and_response_status_is_200
+    factory_model.create_batch(10)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in create_batch
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in <listcomp>
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_numbers_of_sql_query_and_response_status_is_200_098_Incident (ralph.admin.tests.tests_views.ViewsTest)
+Incident(id, type, title, description, status, assignee, reporter, ticket_id, created_date, update_date, resolved_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/tests_views.py", line 181, in test_numbers_of_sql_query_and_response_status_is_200
+    factory_model.create_batch(10)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in create_batch
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in <listcomp>
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_numbers_of_sql_query_and_response_status_is_200_099_Problem (ralph.admin.tests.tests_views.ViewsTest)
+Problem(id, type, title, description, status, assignee, reporter, ticket_id, created_date, update_date, resolved_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/tests_views.py", line 181, in test_numbers_of_sql_query_and_response_status_is_200
+    factory_model.create_batch(10)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in create_batch
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in <listcomp>
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_numbers_of_sql_query_and_response_status_is_200_100_Failure (ralph.admin.tests.tests_views.ViewsTest)
+Failure(id, type, title, description, status, assignee, reporter, ticket_id, created_date, update_date, resolved_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/ddt.py", line 221, in wrapper
+    return func(self, *args, **kwargs)
+  File "/app/src/ralph/admin/tests/tests_views.py", line 181, in test_numbers_of_sql_query_and_response_status_is_200
+    factory_model.create_batch(10)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in create_batch
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in <listcomp>
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+ERROR: test_str_and_type_field (ralph.assets.tests.test_api.BaseObjectAPITests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.ForeignKeyViolation: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 419, in _setup_and_call
+    self._post_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1279, in _post_teardown
+    self._fixture_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1509, in _fixture_teardown
+    connections[db_name].check_constraints()
+  File "/venv/lib/python3.10/site-packages/django/db/backends/postgresql/base.py", line 383, in check_constraints
+    cursor.execute("SET CONSTRAINTS ALL IMMEDIATE")
+  File "/app/src/ralph/lib/metrics/middlewares.py", line 71, in new_execute
+    return old_execute(self, sql, params)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+django.db.utils.IntegrityError: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+======================================================================
+ERROR: test_does_not_load_all_polymorphic_rows_into_memory (ralph.data_importer.tests.test_migrate_files_to_s3.MigrateFilesToS3CommandTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.ForeignKeyViolation: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 419, in _setup_and_call
+    self._post_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1279, in _post_teardown
+    self._fixture_teardown()
+  File "/venv/lib/python3.10/site-packages/django/test/testcases.py", line 1509, in _fixture_teardown
+    connections[db_name].check_constraints()
+  File "/venv/lib/python3.10/site-packages/django/db/backends/postgresql/base.py", line 383, in check_constraints
+    cursor.execute("SET CONSTRAINTS ALL IMMEDIATE")
+  File "/app/src/ralph/lib/metrics/middlewares.py", line 71, in new_execute
+    return old_execute(self, sql, params)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 67, in execute
+    return self._execute_with_wrappers(
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 80, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 84, in _execute
+    with self.db.wrap_database_errors:
+  File "/venv/lib/python3.10/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/venv/lib/python3.10/site-packages/django/db/backends/utils.py", line 87, in _execute
+    return self.cursor.execute(sql)
+  File "/venv/lib/python3.10/site-packages/psycopg/cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+django.db.utils.IntegrityError: insert or update on table "trade_marks_trademark" violates foreign key constraint "trade_marks_trademar_type_id_7ffc3542_fk_trade_mar"
+DETAIL:  Key (type_id)=(2) is not present in table "trade_marks_trademarkkind".
+
+======================================================================
+ERROR: test_operation_changelist_should_run_2_queries (ralph.operations.tests.test_admin.OperationAdminViewTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/operations/tests/test_admin.py", line 10, in test_operation_changelist_should_run_2_queries
+    OperationFactory.create_batch(5)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in create_batch
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 540, in <listcomp>
+    return [cls.create(**kwargs) for _ in range(size)]
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 528, in create
+    return cls._generate(enums.CREATE_STRATEGY, kwargs)
+  File "/venv/lib/python3.10/site-packages/factory/django.py", line 117, in _generate
+    return super()._generate(strategy, params)
+  File "/venv/lib/python3.10/site-packages/factory/base.py", line 465, in _generate
+    return step.build()
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 258, in build
+    step.resolve(pre)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 199, in resolve
+    self.attributes[field_name] = getattr(self.stub, field_name)
+  File "/venv/lib/python3.10/site-packages/factory/builder.py", line 344, in __getattr__
+    value = value.evaluate_pre(
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 48, in evaluate_pre
+    return self.evaluate(instance, step, context)
+  File "/venv/lib/python3.10/site-packages/factory/declarations.py", line 100, in evaluate
+    return self.function(instance)
+  File "/app/src/ralph/operations/tests/factories.py", line 44, in <lambda>
+    status = factory.LazyAttribute(lambda obj: get_operation_status("Open"))
+  File "/app/src/ralph/operations/tests/factories.py", line 23, in get_operation_status
+    return OperationStatus.objects.get(name=name)
+  File "/venv/lib/python3.10/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+  File "/venv/lib/python3.10/site-packages/django/db/models/query.py", line 639, in get
+    raise self.model.DoesNotExist(
+ralph.operations.models.OperationStatus.DoesNotExist: OperationStatus matching query does not exist.
+
+======================================================================
+FAIL: test_import_export_permissions_095_ralph_trade_marks_models_TradeMark (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase) (user='admin_user')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 227, in test_import_export_permissions
+    self._assert_can_export(model, model_admin, user, obj)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 151, in _assert_can_export
+    self.assertGreaterEqual(len(dataset), 1, msg="Exported object not found")
+AssertionError: 0 not greater than or equal to 1 : Exported object not found
+
+======================================================================
+FAIL: test_import_export_permissions_095_ralph_trade_marks_models_TradeMark (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase) (user='full_user')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 227, in test_import_export_permissions
+    self._assert_can_export(model, model_admin, user, obj)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 151, in _assert_can_export
+    self.assertGreaterEqual(len(dataset), 1, msg="Exported object not found")
+AssertionError: 0 not greater than or equal to 1 : Exported object not found
+
+======================================================================
+FAIL: test_import_export_permissions_095_ralph_trade_marks_models_TradeMark (ralph.admin.tests.test_import_export_permissions.ImportExportPermissionsForAllModelsTestCase) (user='readonly_user')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 238, in test_import_export_permissions
+    self._assert_can_export(model, model_admin, self.readonly_user, obj)
+  File "/app/src/ralph/admin/tests/test_import_export_permissions.py", line 151, in _assert_can_export
+    self.assertGreaterEqual(len(dataset), 1, msg="Exported object not found")
+AssertionError: 0 not greater than or equal to 1 : Exported object not found
+
+======================================================================
+FAIL: test_i10_region_mismatch_transition (ralph.licences.tests.test_licence_journey_integration.LicenceJourneyIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/licences/tests/test_licence_journey_integration.py", line 112, in test_i10_region_mismatch_transition
+    self.assertFalse(BaseObjectLicence.objects.filter(licence=licence, base_object=self.asset).exists())
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 1726 tests in 856.129s
+
+FAILED (failures=4, errors=21, skipped=8)
+Preserving test database for alias 'default'...
+resp1

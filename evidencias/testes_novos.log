@@ -1,0 +1,22 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+debconf: delaying package configuration, since apt-utils is not installed
+Using existing test database for alias 'default'...
+Found 31 test(s).
+.........F....System check identified no issues (2 silenced).
+.................
+======================================================================
+FAIL: test_i10_region_mismatch_transition (ralph.licences.tests.test_licence_journey_integration.LicenceJourneyIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/licences/tests/test_licence_journey_integration.py", line 112, in test_i10_region_mismatch_transition
+    self.assertFalse(BaseObjectLicence.objects.filter(licence=licence, base_object=self.asset).exists())
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 31 tests in 8.442s
+
+FAILED (failures=1)
+Preserving test database for alias 'default'...

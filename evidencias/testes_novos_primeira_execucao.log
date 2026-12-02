@@ -1,0 +1,103 @@
+Unable to find image 'python:3.10-bookworm' locally
+3.10-bookworm: Pulling from library/python
+d0547aac867b: Pulling fs layer
+a4edf9c328e8: Pulling fs layer
+610dc773fbd7: Pulling fs layer
+cd4933487f0d: Pulling fs layer
+8cb71386cfcf: Pulling fs layer
+fe246a57bae5: Pulling fs layer
+c6c71fff0869: Pulling fs layer
+88648fd4a015: Download complete
+d0547aac867b: Download complete
+ce8df2271baa: Download complete
+cd4933487f0d: Download complete
+fe246a57bae5: Download complete
+a4edf9c328e8: Download complete
+8cb71386cfcf: Download complete
+8cb71386cfcf: Pull complete
+a4edf9c328e8: Pull complete
+c6c71fff0869: Download complete
+c6c71fff0869: Pull complete
+610dc773fbd7: Download complete
+610dc773fbd7: Pull complete
+cd4933487f0d: Pull complete
+d0547aac867b: Pull complete
+fe246a57bae5: Pull complete
+Digest: sha256:f72a86806f92fe13a49f49aeca1db0b19ea5cf4a0470b842a01b0e14314945b8
+Status: Downloaded newer image for python:3.10-bookworm
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+debconf: delaying package configuration, since apt-utils is not installed
+Using existing test database for alias 'default'...
+Found 31 test(s).
+
+Total scans: 0
+Deleted scans: 0
+
+All scans: 0
+Scans marked as patched: 0
+Removing 0 reserved IPs
+...FF...FF....System check identified no issues (2 silenced).
+...F.F...........
+======================================================================
+FAIL: test_i04_model_rejects_above_limit (ralph.licences.tests.test_licence_journey_integration.LicenceJourneyIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/licences/tests/test_licence_journey_integration.py", line 66, in test_i04_model_rejects_above_limit
+    with self.assertRaises(ValidationError):
+AssertionError: ValidationError not raised
+
+======================================================================
+FAIL: test_i05_reject_zero_quantity (ralph.licences.tests.test_licence_journey_integration.LicenceJourneyIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/licences/tests/test_licence_journey_integration.py", line 74, in test_i05_reject_zero_quantity
+    with self.assertRaises(ValidationError):
+AssertionError: ValidationError not raised
+
+======================================================================
+FAIL: test_i09_full_licence_transition (ralph.licences.tests.test_licence_journey_integration.LicenceJourneyIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/licences/tests/test_licence_journey_integration.py", line 104, in test_i09_full_licence_transition
+    self.assertEqual(self.balance(), (3, 0))
+AssertionError: Tuples differ: (4, -1) != (3, 0)
+
+First differing element 0:
+4
+3
+
+- (4, -1)
++ (3, 0)
+
+======================================================================
+FAIL: test_i10_region_mismatch_transition (ralph.licences.tests.test_licence_journey_integration.LicenceJourneyIntegrationTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/licences/tests/test_licence_journey_integration.py", line 114, in test_i10_region_mismatch_transition
+    self.assertFalse(BaseObjectLicence.objects.filter(licence=licence, base_object=self.asset).exists())
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_s04_api_above_limit (ralph.licences.tests.test_licence_journey_system.LicenceJourneySystemTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/licences/tests/test_licence_journey_system.py", line 93, in test_s04_api_above_limit
+    self.assertEqual(response.status_code, 400, response.data)
+AssertionError: 201 != 400 : {'id': 23, 'url': 'http://testserver/api/base-objects-licences/23/', 'quantity': 1, 'licence': 42, 'base_object': 43}
+
+======================================================================
+FAIL: test_s06_admin_limit (ralph.licences.tests.test_licence_journey_system.LicenceJourneySystemTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/app/src/ralph/licences/tests/test_licence_journey_system.py", line 125, in test_s06_admin_limit
+    self.assertFalse(BaseObjectLicence.objects.filter(licence=other).exists(),
+AssertionError: True is not false : Admin accepted quantity greater than available capacity
+
+----------------------------------------------------------------------
+Ran 31 tests in 11.781s
+
+FAILED (failures=6)
+Preserving test database for alias 'default'...
