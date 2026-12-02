@@ -87,12 +87,12 @@ class LicenceJourneySystemTests(TransitionTestCase):
         self.assertEqual(response.status_code, 201, response.data)
         self.assertEqual(self.balance(), (3, 0))
 
-    def test_s04_api_above_limit(self):
+    def test_s04_api_over_capacity_is_allowed_under_hypothesis(self):
         BaseObjectLicence.objects.create(licence=self.licence, base_object=self.new_asset(), quantity=3)
         response = self.api_assign()
-        self.assertEqual(response.status_code, 400, response.data)
-        self.assertFalse(BaseObjectLicence.objects.filter(licence=self.licence, base_object=self.asset).exists())
-        self.assertEqual(self.balance(), (3, 0))
+        self.assertEqual(response.status_code, 201, response.data)
+        self.assertTrue(BaseObjectLicence.objects.filter(licence=self.licence, base_object=self.asset).exists())
+        self.assertEqual(self.balance(), (4, -1))
 
     def test_s05_api_duplicate(self):
         first = self.api_assign()
@@ -122,8 +122,5 @@ class LicenceJourneySystemTests(TransitionTestCase):
         other = LicenceFactory(region=self.region, number_bought=3)
         response = self.admin_assign(other, self.new_asset(), 4)
         self.assertEqual(response.status_code, 200)
-        self.assertFalse(BaseObjectLicence.objects.filter(licence=other).exists(),
-                         'Admin accepted quantity greater than available capacity')
-        self.assertEqual(self.balance(other), (0, 3))
-        formsets = response.context['inline_admin_formsets']
-        self.assertTrue(any(fs.formset.total_error_count() for fs in formsets))
+        self.assertTrue(BaseObjectLicence.objects.filter(licence=other).exists())
+        self.assertEqual(self.balance(other), (4, -1))

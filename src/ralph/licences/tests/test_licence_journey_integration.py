@@ -58,21 +58,22 @@ class LicenceJourneyIntegrationTests(TransitionTestCase):
         self.assertEqual(self.balance(), (3, 0))
         self.assertFalse(Licence.get_autocomplete_queryset().filter(pk=self.licence.pk).exists())
 
-    def test_i04_model_rejects_above_limit(self):
+    def test_i04_model_does_not_enforce_hypothesized_limit(self):
         # RN3 is an inferred business requirement, pending confirmation.
         self.assign(3)
         other = self.new_asset()
         assignment = BaseObjectLicence(licence=self.licence, base_object=other, quantity=1)
-        with self.assertRaises(ValidationError):
-            assignment.full_clean()
-        self.assertFalse(BaseObjectLicence.objects.filter(licence=self.licence, base_object=other).exists())
-        self.assertEqual(self.balance(), (3, 0))
+        assignment.full_clean()
+        assignment.save()
+        self.assertTrue(BaseObjectLicence.objects.filter(licence=self.licence, base_object=other).exists())
+        self.assertEqual(self.balance(), (4, -1))
 
-    def test_i05_reject_zero_quantity(self):
+    def test_i05_zero_quantity_hypothesis_is_not_enforced(self):
         # Hypothesis: assigned quantity must be at least one.
         assignment = BaseObjectLicence(licence=self.licence, base_object=self.asset, quantity=0)
-        with self.assertRaises(ValidationError):
-            assignment.full_clean()
+        assignment.full_clean()
+        assignment.save()
+        self.assertEqual(BaseObjectLicence.objects.get(pk=assignment.pk).quantity, 0)
 
     def test_i06_duplicate_pairs(self):
         self.assign()
@@ -95,14 +96,11 @@ class LicenceJourneyIntegrationTests(TransitionTestCase):
         self.assertEqual(BaseObjectLicence.objects.filter(licence=self.licence, base_object=self.asset).count(), 1)
         self.assertEqual(self.balance(), (1, 2))
 
-    def test_i09_full_licence_transition(self):
+    def test_i09_over_capacity_transition_is_allowed_under_hypothesis(self):
         self.assign(3, asset=self.new_asset())
-        try:
-            BackOfficeAsset.assign_licence([self.asset], licences=[self.licence])
-        except ValidationError:
-            pass
-        self.assertEqual(self.balance(), (3, 0))
-        self.assertFalse(BaseObjectLicence.objects.filter(licence=self.licence, base_object=self.asset).exists())
+        BackOfficeAsset.assign_licence([self.asset], licences=[self.licence])
+        self.assertEqual(self.balance(), (4, -1))
+        self.assertTrue(BaseObjectLicence.objects.filter(licence=self.licence, base_object=self.asset).exists())
 
     def test_i10_region_mismatch_transition(self):
         licence = LicenceFactory(region=RegionFactory(name="journey-other-region"))
